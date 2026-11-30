@@ -8,7 +8,7 @@ This project studies how a model trained on annotated HSLVision crops can recogn
 
 - `code/` contains the classification, regression, detection and evaluation notebooks. Each subfolder includes a README describing its experiments.
 - `predictions_T2/` contains the final Faster R-CNN annotations for T2 batch 054: 49 frames with IDs 2651–2699.
-- **[▶ Click here to read the Report](https://github.com/Agostini1995653/Machine-Learning-Projects/blob/main/Hw1_Robot_Soccer_Perception/Report_Hw1_Agostini_1995653.pdf)**
+- **[Click here to read the Report](https://github.com/Agostini1995653/Machine-Learning-Projects/blob/main/Hw1_Robot_Soccer_Perception/Report_Hw1_Agostini_1995653.pdf)**
 
 ## Experimental pipeline
 
